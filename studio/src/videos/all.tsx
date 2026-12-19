@@ -15,4 +15,5 @@ import {kartikeya, kharmas, mokshada} from './auto-20261207';
 import {pippalad, durva, krishnaant} from './auto-20261210';
 import {hanumansindoor, shivjal, lakshmantyag} from './auto-20261213';
 import {annapurna, ekdant, suvarchala} from './auto-20261216';
-export const ALL = [barbarik, eklavya, ghatotkach, ravan, shani, abhimanyu, karna, jatayu, shravan, nachiketa, bhishma, balhanuman, balhanuman30, ashwatthama, iravan, kumbhakarna, amba, gandhari, sahadev, jarasandh, urmila, kaalbhairav, ekadashi, hanumanshani, vivahpanchami, gitashrota, dattatreya, anugita, tulsishiv, hanumadramayan, kartikeya, kharmas, mokshada, pippalad, durva, krishnaant, hanumansindoor, shivjal, lakshmantyag, annapurna, ekdant, suvarchala];
+import {natraj, mushak, sudama} from './auto-20261219';
+export const ALL = [barbarik, eklavya, ghatotkach, ravan, shani, abhimanyu, karna, jatayu, shravan, nachiketa, bhishma, balhanuman, balhanuman30, ashwatthama, iravan, kumbhakarna, amba, gandhari, sahadev, jarasandh, urmila, kaalbhairav, ekadashi, hanumanshani, vivahpanchami, gitashrota, dattatreya, anugita, tulsishiv, hanumadramayan, kartikeya, kharmas, mokshada, pippalad, durva, krishnaant, hanumansindoor, shivjal, lakshmantyag, annapurna, ekdant, suvarchala, natraj, mushak, sudama];

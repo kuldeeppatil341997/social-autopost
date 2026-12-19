@@ -116,6 +116,14 @@ export const LOOKS: Record<string, Look> = {
   parashuram: {skin: '#C98A5A', torso: '#C98A5A', dhoti: '#E57A2B', sash: '#F4EFE4', crown: 'jata', hair: '#2a1a10', beard: '#2a1a10', tilak: '#F4EFE4', kundal: true, bulk: 1.15},
   annapurna: {skin: '#EDC09A', dhoti: '#E5A81E', torso: '#C2262E', sash: GOLD, crown: 'mukut', hair: '#1d1410', saree: true, kundal: true, tilak: '#D2322F'},
   suvarchala: {skin: '#F2C08A', dhoti: '#F2A93A', torso: '#E5762B', sash: '#C2262E', crown: 'mukut', hair: '#1d1410', saree: true, kundal: true, tilak: '#D2322F'},
+  apasmara: {skin: '#4A3A5A', torso: '#3A2A48', dhoti: '#1A1222', belt: '#6A5A7A', crown: 'wild', hair: '#0E0A14', tusks: true, bulk: 1.3, glowEyes: '#9AD0FF'},
+  kraunch: {skin: '#E9C49A', dhoti: '#5A8AD8', torso: '#2E5A8A', sash: '#F2B632', crown: 'mukut', hair: '#1d1410', kundal: true, tilak: '#F2B632'},
+  vamdev: {skin: '#D9B08A', torso: '#D9B08A', dhoti: '#F4EFE4', sash: '#B2321E', crown: 'jata', hair: '#8A7A6A', beard: '#8A7A6A', tilak: '#F4EFE4'},
+  parashar: {skin: '#C99A70', torso: '#C99A70', dhoti: '#E57A2B', sash: '#F4EFE4', crown: 'jata', hair: '#EEE9E0', beard: '#EEE9E0', tilak: '#D2322F'},
+  sudama: {skin: '#C99A70', torso: '#C99A70', dhoti: '#EDE6DA', sash: '#B8A27A', crown: 'shikha', hair: '#1d1410', tilak: '#D2322F', bulk: 0.9},
+  sandipani: {skin: '#D9B08A', torso: '#D9B08A', dhoti: '#F2B632', sash: '#F4EFE4', crown: 'bun', hair: '#DDD8CE', beard: '#DDD8CE', tilak: '#F4EFE4'},
+  gurumaa: {skin: '#D9A877', torso: '#E57A2B', dhoti: '#F2B632', sash: '#C2262E', crown: 'none', hair: '#3a2a20', saree: true, kundal: true, tilak: '#D2322F'},
+  chor: {skin: '#7A5A3A', torso: '#2A2A2A', dhoti: '#3A3A3A', sash: '#1A1A1A', crown: 'bun', hair: '#1d1410', mustache: true},
 };
 
 const Limb: React.FC<{x: number; y: number; rot: number; len: number; w: number; fill: string; band?: string; children?: React.ReactNode}> = ({x, y, rot, len, w, fill, band, children}) => (

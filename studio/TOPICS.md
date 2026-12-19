@@ -43,3 +43,6 @@
 40. Annapurna Jayanti, Mahadev ne Parvati se bhiksha maangi, Kashi (annapurna)
 41. Ganesh ji ka daant kisne toda, Parashuram ka farsa, Ekdant (ekdant)
 42. Hanuman ji ki patni Suvarchala, Surya ki 9 vidyaayein, Khammam mandir (suvarchala)
+43. Natraj ke pair ke neeche kaun, Apasmar, baagh ki khaal aur naag, Ardra Darshan (natraj)
+44. Bappa ka chooha kaun tha, Kraunch gandharv, Vamdev ka shraap, Akhurath Sankashti (mushak)
+45. Sudama gareeb kyon the, shraapit chane, Krishna Sudama dosti, lokkatha (sudama)
