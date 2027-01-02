@@ -1,0 +1,33 @@
+name: Reel stats
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch performance numbers (read-only)
+        env:
+          KAALCHITRA_IG_USER_ID: ${{ secrets.KAALCHITRA_IG_USER_ID }}
+          KAALCHITRA_IG_TOKEN: ${{ secrets.KAALCHITRA_IG_TOKEN }}
+          KAALCHITRA_YT_CLIENT_ID: ${{ secrets.KAALCHITRA_YT_CLIENT_ID }}
+          KAALCHITRA_YT_CLIENT_SECRET: ${{ secrets.KAALCHITRA_YT_CLIENT_SECRET }}
+          KAALCHITRA_YT_REFRESH_TOKEN: ${{ secrets.KAALCHITRA_YT_REFRESH_TOKEN }}
+        run: node scripts/stats.mjs --channel kaalchitra
+      - name: Save stats
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || (git commit -m "Reel stats $(date -u +%F)" && (git push || (git pull --rebase && git push)))
